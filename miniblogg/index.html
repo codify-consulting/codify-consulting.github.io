@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Korte innlegg fra Per Otto Bergum Christensen om kode, arkitektur og kodeagenter." />
+    <meta name="theme-color" content="#f4f0e8" />
+    <title>Miniblogg | Per Otto Bergum Christensen</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#innhold">Hopp til innhold</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../" aria-label="Codify Consulting, til forsiden">
+          <strong>Codify</strong>
+          <span>Consulting</span>
+        </a>
+        <nav aria-label="Hovedmeny">
+          <a href="../#bakgrunn">Bakgrunn</a>
+          <a href="../#kontakt">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="innhold" tabindex="-1" class="miniblog">
+      <div class="shell miniblog-shell">
+        <p class="eyebrow">Miniblogg</p>
+
+        <article class="post" id="2026-12-06-kodebasen">
+          <p class="post-date"><time datetime="2026-12-06">6. desember 2026</time></p>
+          <h1>Er kodebasen ryddig, eller har du bare blitt vant til den?</h1>
+          <p>Avhengigheter vokser fram én import av gangen. Etter hvert kan pakker bli så tett koblet at små endringer blir vanskelige å avgrense.</p>
+          <p>Når jeg skal vurdere strukturen i en kodebase, begynner jeg derfor gjerne med avhengigheter og sykler.</p>
+          <p>Jeg har laget ply-deps for å gjøre dette enklere å undersøke. Verktøyet analyserer avhengigheter mellom Java-pakker, finner sykler og beregner en avhengighetsscore fra 1 til 10.</p>
+          <p>Det er laget med kodeagenter, for kodeagenter. Med verktøyet og en tilhørende skill kan agenten undersøke hvilke avhengigheter som holder syklene sammen, vurdere hvor de kan brytes, og måle før og etter en endring.</p>
+          <p>Skrevet i Rust. Det analyserer en åpen kodebase på rundt 380 000 linjer på under ett sekund. Raskt nok til å inngå i hver runde med opprydding.</p>
+          <p>Åpen kildekode: <a href="https://github.com/plybuild/ply-deps">github.com/plybuild/ply-deps</a><br />Mer om verktøyet: <a href="https://plybuild.io/ply-deps/">plybuild.io/ply-deps</a></p>
+          <p>Hva finner du hvis du lar agenten undersøke din kodebase?</p>
+          <p class="post-source"><a href="https://www.linkedin.com/in/perottobc/">Også publisert på LinkedIn <span aria-hidden="true">↗</span></a></p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>Codify Consulting AS · Org.nr. 923 119 671</p>
+        <p>© 2026 Codify Consulting</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -260,6 +260,52 @@ h2 {
   font-size: 15px;
 }
 
+.miniblog {
+  padding-block: clamp(64px, 9vw, 112px);
+}
+
+.miniblog-shell {
+  max-width: 720px;
+}
+
+.post + .post {
+  margin-top: 72px;
+  padding-top: 56px;
+  border-top: 1px solid var(--line);
+}
+
+.post h1 {
+  margin: 0 0 28px;
+  font-size: clamp(32px, 4.4vw, 48px);
+  line-height: 1.08;
+}
+
+.post p {
+  color: #34414d;
+  font-size: 19px;
+}
+
+.post a {
+  color: var(--cobalt);
+}
+
+.post .post-date {
+  margin: 0 0 12px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--steel);
+}
+
+.post .post-source {
+  margin-top: 32px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
 .contact {
   padding-block: clamp(80px, 9vw, 112px);
   color: white;
