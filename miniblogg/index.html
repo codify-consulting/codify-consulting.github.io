@@ -29,6 +29,19 @@
       <div class="shell miniblog-shell">
         <p class="eyebrow">Miniblogg</p>
 
+        <article class="post" id="2026-12-12-se-og-del">
+          <p class="post-date"><time datetime="2026-12-12">12. desember 2026</time></p>
+          <h1>Se og del avhengighetene før dere rydder</h1>
+          <p>Forrige uke skrev jeg om ply-deps. Det måler hvor mye av koden en endring kan nå gjennom avhengighetene mellom Java-pakker, og gir kodebasen en avhengighetsscore. En agent får vite hva som trekker scoren ned, hvilke pakker som koster mest, og hvilke filer og linjer som holder en syklus sammen.</p>
+          <p>Men et menneske ser ikke kodebasen i et tall. Vi skal både ha handa på rattet og se hva vi har foran oss.</p>
+          <p>Derfor har jeg laget ply-dep-map. Det gjør resultatet fra ply-deps om til et kart med drilldown fra moduler og grupper til pakker og filer, helt ned til linjen der avhengigheten oppstår. Kartet er én HTML-fil som virker uten nett.</p>
+          <img src="2026-12-12-ply-dep-map.png" width="1600" height="570" alt="Kart over modulene i ThingsBoard med avhengighetene mellom dem som piler." />
+          <p>På ThingsBoard, en åpen kodebase med 883 pakker, tar måling og kart til sammen under to sekunder.</p>
+          <p>Som ply-deps er det laget med kodeagenter, for kodeagenter. Med en tilhørende skill måler agenten koden, lager kartet og forklarer det du ser. I Claude kan agenten dele kartet med resten av teamet i organisasjonen, og drilldown virker også der. Alle er på samme side når dere skal bli enige om hvor det bør ryddes.</p>
+          <p>Åpen kildekode: <a href="https://github.com/plybuild/ply-dep-map">github.com/plybuild/ply-dep-map</a></p>
+          <p>Hva ser du når kodebasen din blir et kart?</p>
+        </article>
+
         <article class="post" id="2026-12-06-kodebasen">
           <p class="post-date"><time datetime="2026-12-06">6. desember 2026</time></p>
           <h1>Er kodebasen ryddig, eller har du bare blitt vant til den?</h1>
